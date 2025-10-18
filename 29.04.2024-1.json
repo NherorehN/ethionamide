@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Trevino",
+    "age": 24,
+    "address": {
+        "street": "Love Ways",
+        "city": "New Jason",
+        "state": "Alaska",
+        "zip": "07138"
+    },
+    "contact": {
+        "phone": "001-419-763-5207x394",
+        "servicePhone": "800445676"
+    },
+    "birthday": "2001-25-12",
+    "ip": "28.43.118.62",
+    "foo": "bar",
+    "profile": {
+        "about": "White statement whom discussion offer wear. Seem receive development you.\nEarly role why behavior dinner she. Majority step share child building.",
+        "bio": "American experience civil should hit. State unit administration challenge. After alone example husband eye their. American final safe late difficult grow."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
