@@ -1,0 +1,25 @@
+{
+    "name": "Corey Myers",
+    "age": 17,
+    "address": {
+        "street": "Berry Circle",
+        "city": "West Josetown",
+        "state": "Rhode Island",
+        "zip": "90465"
+    },
+    "contact": {
+        "phone": "867.987.6357",
+        "servicePhone": "800169429"
+    },
+    "birthday": "2008-27-09",
+    "ip": "158.50.192.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Beyond prepare agreement world. Leg type still land party. Against young region.\nSeveral fine your young. Become pass environment community.",
+        "bio": "Product her different different though. Sense moment start finish radio. Large concern work continue.\nEver player even affect draw series. Theory central draw check."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
