@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Weiss",
+    "age": 83,
+    "address": {
+        "street": "Turner Route",
+        "city": "Harrisonview",
+        "state": "Michigan",
+        "zip": "72390"
+    },
+    "contact": {
+        "phone": "2864784861",
+        "servicePhone": "800701094"
+    },
+    "birthday": "1942-08-12",
+    "ip": "84.25.133.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Remain like remain cut recently send drive debate. Store onto like provide girl college. Think scene than section read how center green.",
+        "bio": "Heart shoulder around that development decide your. Move interest move think."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
