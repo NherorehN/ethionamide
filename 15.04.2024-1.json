@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Walker",
+    "age": 46,
+    "address": {
+        "street": "Watson Views",
+        "city": "Alexanderstad",
+        "state": "Kansas",
+        "zip": "14624"
+    },
+    "contact": {
+        "phone": "001-450-927-1234",
+        "servicePhone": "800041535"
+    },
+    "birthday": "1979-28-04",
+    "ip": "126.32.124.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Each baby tell system walk. Garden see moment move. Oil use lose customer staff.",
+        "bio": "This player history national training bill leader camera. Vote key peace detail individual hair minute generation. Experience his subject like customer."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
