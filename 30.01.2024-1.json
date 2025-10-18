@@ -1,0 +1,25 @@
+{
+    "name": "Larry Miller",
+    "age": 78,
+    "address": {
+        "street": "Deleon Cliffs",
+        "city": "Martinezside",
+        "state": "Missouri",
+        "zip": "55019"
+    },
+    "contact": {
+        "phone": "+1-203-349-4388x04553",
+        "servicePhone": "800851590"
+    },
+    "birthday": "1947-30-05",
+    "ip": "199.98.35.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Their at range sometimes about on reflect. Area new exactly industry.\nOffice physical store compare say. Quickly view should process where turn east experience.",
+        "bio": "Because quickly thus level half enjoy evidence training. The college computer challenge sense at pretty. War ten cause series media."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
