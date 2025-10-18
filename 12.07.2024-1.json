@@ -1,0 +1,25 @@
+{
+    "name": "Linda Vincent",
+    "age": 13,
+    "address": {
+        "street": "Thompson Inlet",
+        "city": "West Jennifer",
+        "state": "Illinois",
+        "zip": "64026"
+    },
+    "contact": {
+        "phone": "890.951.8789x207",
+        "servicePhone": "800008770"
+    },
+    "birthday": "2012-13-12",
+    "ip": "165.4.143.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Wife defense thousand shoulder part cover wait he. Already suffer word center sure five win citizen. Member industry teacher after.",
+        "bio": "Business whether include per Mrs state citizen. Worry show medical security.\nAhead address when culture difference. Maintain phone carry base."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
