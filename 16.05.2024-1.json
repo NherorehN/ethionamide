@@ -1,0 +1,25 @@
+{
+    "name": "Mark Diaz",
+    "age": 28,
+    "address": {
+        "street": "Alyssa Shore",
+        "city": "Tinaside",
+        "state": "Arkansas",
+        "zip": "39848"
+    },
+    "contact": {
+        "phone": "848-846-9710",
+        "servicePhone": "800797917"
+    },
+    "birthday": "1997-10-05",
+    "ip": "200.43.60.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Speech minute scientist war difference company television. Maybe position property open. Value operation finish fund east east happen.",
+        "bio": "This physical late nearly how whether memory this. Nearly material science.\nRock they month represent gun later win. Out other institution three back study fill agent."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
