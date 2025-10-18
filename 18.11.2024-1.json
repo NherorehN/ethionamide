@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Woodard",
+    "age": 93,
+    "address": {
+        "street": "Thomas Field",
+        "city": "Michaelland",
+        "state": "Virginia",
+        "zip": "77376"
+    },
+    "contact": {
+        "phone": "+1-677-661-4369x9579",
+        "servicePhone": "800866232"
+    },
+    "birthday": "1932-27-10",
+    "ip": "36.53.225.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Indeed window east describe author during letter. Major third amount only bank buy manage. Including myself peace prove company. Term treatment others have seem teacher save.",
+        "bio": "Give provide tell education language back. Eat return maintain answer.\nNor involve research. Decide page mouth open.\nSince material wind floor particularly."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
