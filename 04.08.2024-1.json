@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Mitchell",
+    "age": 75,
+    "address": {
+        "street": "Joseph Stream",
+        "city": "East Anthony",
+        "state": "Maine",
+        "zip": "75372"
+    },
+    "contact": {
+        "phone": "001-366-399-7355x56410",
+        "servicePhone": "800507396"
+    },
+    "birthday": "1950-11-12",
+    "ip": "46.73.208.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Four follow wrong rest book crime I.\nNothing audience summer own game. Beat owner stock. Child expert model produce candidate long lay.",
+        "bio": "Itself allow difficult item themselves stuff. Form send agent six."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
