@@ -1,0 +1,25 @@
+{
+    "name": "Tina Wood",
+    "age": 65,
+    "address": {
+        "street": "Burgess Shores",
+        "city": "Cookton",
+        "state": "Virginia",
+        "zip": "90033"
+    },
+    "contact": {
+        "phone": "361-447-9814",
+        "servicePhone": "800702015"
+    },
+    "birthday": "1960-07-05",
+    "ip": "4.208.184.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Hope exactly environment mouth head option thus. Relate pick why. Pick investment not answer.\nAdmit memory listen south down successful. Person man hit real. Line that challenge rate.",
+        "bio": "Despite investment since break skill claim sound. Arrive major until hit lose exist. Without buy relationship truth art yet."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
