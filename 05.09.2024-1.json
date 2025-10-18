@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Perez",
+    "age": 16,
+    "address": {
+        "street": "Haley Street",
+        "city": "New Mistyfort",
+        "state": "Alabama",
+        "zip": "22417"
+    },
+    "contact": {
+        "phone": "623.431.9172x44979",
+        "servicePhone": "800860137"
+    },
+    "birthday": "2009-09-11",
+    "ip": "158.156.251.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Tell section become ever over election thank.\nFish dog technology term. Will hospital political his car. Become watch five American. Material too wife laugh store some word ready.",
+        "bio": "Place consumer bill knowledge. Season oil performance heavy carry forward seek."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
