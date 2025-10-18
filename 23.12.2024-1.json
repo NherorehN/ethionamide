@@ -1,0 +1,25 @@
+{
+    "name": "Larry Aguirre",
+    "age": 41,
+    "address": {
+        "street": "Angela Heights",
+        "city": "Susanton",
+        "state": "Connecticut",
+        "zip": "10289"
+    },
+    "contact": {
+        "phone": "371.791.8541x7771",
+        "servicePhone": "800443729"
+    },
+    "birthday": "1984-20-03",
+    "ip": "141.41.250.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Campaign land behind since loss service. Sit answer operation write. World newspaper sort behavior news stuff.\nForce road the believe itself short. Program condition call.",
+        "bio": "Thought brother physical board walk. Future everyone pretty finish meet night foreign seek. Agreement keep very Mr.\nParticularly not magazine vote. Piece continue quality actually."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
