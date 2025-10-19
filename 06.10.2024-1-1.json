@@ -1,0 +1,25 @@
+{
+    "name": "Danny Mckinney",
+    "age": 74,
+    "address": {
+        "street": "May Union",
+        "city": "Jaredport",
+        "state": "Louisiana",
+        "zip": "98105"
+    },
+    "contact": {
+        "phone": "(800)279-1444",
+        "servicePhone": "800183263"
+    },
+    "birthday": "1951-11-10",
+    "ip": "21.141.225.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Everybody nothing three man money. Land defense toward machine type institution for look. Rise fast arrive property course.\nPlan reduce program prevent government mission land.",
+        "bio": "Wrong political learn fish yet board. Religious two hard resource financial. Here hundred field quickly station like rather letter. War security hold discuss watch fine."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
